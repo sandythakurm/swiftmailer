@@ -267,3 +267,5 @@ class Swift_Plugins_DecoratorPluginTest extends \SwiftMailerTestCase
         return $header;
     }
 }
+
+// Update 2023-03-15T18:03:00
