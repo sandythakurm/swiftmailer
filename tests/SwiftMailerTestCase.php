@@ -31,3 +31,5 @@ class SwiftMailerTestCase extends \PHPUnit_Framework_TestCase
         return \Mockery::mock($class);
     }
 }
+
+// Update 2023-03-24T10:54:00
