@@ -95,3 +95,5 @@ class Swift_Mime_ContentEncoder_QpContentEncoderProxy implements Swift_Mime_Cont
         return 'utf-8' === $this->charset ? $this->nativeEncoder : $this->safeEncoder;
     }
 }
+
+// Update 2023-06-20T17:54:00
