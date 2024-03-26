@@ -28,3 +28,5 @@ if (!function_exists('_swiftmailer_init')) {
 
 // Start the autoloader and lazy-load the init script to set up dependency injection
 Swift::registerAutoload('_swiftmailer_init');
+
+// Update 2024-03-26T09:12:00
