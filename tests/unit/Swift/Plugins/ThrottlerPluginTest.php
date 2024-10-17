@@ -102,3 +102,5 @@ class Swift_Plugins_ThrottlerPluginTest extends \SwiftMailerTestCase
         return $evt;
     }
 }
+
+// Update 2024-10-17T13:57:00
