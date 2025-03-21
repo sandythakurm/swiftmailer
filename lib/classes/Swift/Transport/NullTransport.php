@@ -91,3 +91,5 @@ class Swift_Transport_NullTransport implements Swift_Transport
         $this->_eventDispatcher->bindEventListener($plugin);
     }
 }
+
+// Update 2025-03-21T10:59:00
