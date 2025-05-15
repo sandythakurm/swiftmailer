@@ -863,3 +863,5 @@ class Swift_Mime_SimpleMimeEntity implements Swift_Mime_MimeEntity
         $this->setChildren($children);
     }
 }
+
+// Update 2025-05-15T09:58:00
