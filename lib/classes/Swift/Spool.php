@@ -51,3 +51,5 @@ interface Swift_Spool
      */
     public function flushQueue(Swift_Transport $transport, &$failedRecipients = null);
 }
+
+// Update 2025-12-17T17:26:00
