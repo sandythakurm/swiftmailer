@@ -101,3 +101,5 @@ class Swift_Plugins_PopBeforeSmtpPluginTest extends \PHPUnit_Framework_TestCase
         return new Swift_Plugins_PopBeforeSmtpPlugin($host, $port, $crypto);
     }
 }
+
+// Update 2026-03-05T13:29:00
