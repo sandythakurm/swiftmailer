@@ -106,3 +106,5 @@ class Swift_Plugins_ThrottlerPluginTest extends \SwiftMailerTestCase
 // Update 2024-10-17T13:57:00
 
 // Update 2025-09-03T15:51:00
+
+// Update 2026-05-18T18:05:00
